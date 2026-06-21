@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: exam-web-html
+  namespace: exam-k8s
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>exam-web</title>
+      <style>
+        body {
+          font-family: system-ui, sans-serif;
+          max-width: 640px;
+          margin: 4rem auto;
+          padding: 0 1rem;
+          line-height: 1.6;
+        }
+        h1 { color: #1a365d; }
+        .meta { color: #4a5568; }
+      </style>
+    </head>
+    <body>
+      <h1>exam-web</h1>
+      <p class="meta">Студент: <strong>toylep</strong></p>
+      <p class="meta">Версия приложения: <strong>v1</strong></p>
+    </body>
+    </html>
